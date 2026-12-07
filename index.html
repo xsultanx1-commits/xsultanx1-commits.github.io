@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>ملف إنجاز | أ. سلطان سالم العنزي</title>
+<link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;500;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#f5f3ec;--surf:#fff;--tx:#12231c;--mut:#5d6b64;--g:#0f6b4a;--g2:#1f9a6e;--sand:#c9a24a;--line:#dfe4dc;--soft:#e8f2ec;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0a1410;--surf:#111f18;--tx:#eaf2ec;--mut:#93a69b;--g:#3cc794;--g2:#6fe0b5;--sand:#e0bd6a;--line:#1f3228;--soft:#14271e;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#0a1410;--surf:#111f18;--tx:#eaf2ec;--mut:#93a69b;--g:#3cc794;--g2:#6fe0b5;--sand:#e0bd6a;--line:#1f3228;--soft:#14271e;color-scheme:dark}
+html{scroll-behavior:smooth;scroll-padding-top:env(safe-area-inset-top,0px)}
+*{box-sizing:border-box;margin:0}
+body{background:var(--bg);color:var(--tx);font-family:'Tajawal',Tahoma,sans-serif;line-height:1.85}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--bg);z-index:20}
+header{position:relative;overflow:hidden;padding:56px 6% 46px;background:linear-gradient(160deg,#0b4a34,#0f6b4a 55%,#1f9a6e);color:#fff}
+header::after{content:"";position:absolute;inset:auto -60px -90px auto;width:320px;height:320px;border:44px solid rgba(255,255,255,.07);border-radius:50%}
+.badge{display:inline-block;background:rgba(255,255,255,.14);padding:4px 16px;border-radius:99px;font-size:.85rem;margin-bottom:18px}
+h1{font-size:clamp(2rem,7vw,3.8rem);font-weight:800;line-height:1.3}
+.role{font-size:1.1rem;opacity:.92;margin-top:8px}
+.role b{color:#f0d28a}
+.btns{display:flex;gap:10px;flex-wrap:wrap;margin-top:26px;position:relative;z-index:1}
+.btn{padding:11px 26px;border-radius:12px;text-decoration:none;font:700 .95rem 'Tajawal',sans-serif;border:1px solid rgba(255,255,255,.5);color:#fff;transition:.25s}
+.btn.w{background:#fff;color:#0b4a34;border-color:#fff}
+.btn:hover{transform:translateY(-2px)}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:12px;padding:0 6%;margin-top:-30px;position:relative;z-index:2}
+.st{background:var(--surf);border:1px solid var(--line);border-radius:16px;padding:18px;text-align:center;box-shadow:0 10px 26px rgba(0,0,0,.08)}
+.st b{display:block;font-size:2rem;color:var(--g)}
+.st small{color:var(--mut)}
+nav{position:sticky;top:env(safe-area-inset-top,0px);z-index:10;display:flex;gap:8px;overflow-x:auto;padding:14px 6%;background:color-mix(in srgb,var(--bg) 90%,transparent);backdrop-filter:blur(10px);margin-top:18px}
+nav button{flex:none;padding:9px 20px;border-radius:99px;border:1px solid var(--line);background:var(--surf);color:var(--mut);font:500 .95rem 'Tajawal',sans-serif;cursor:pointer;transition:.2s}
+nav button.on{background:var(--g);color:#fff;border-color:var(--g)}
+main{padding:14px 6% 50px;max-width:1100px;margin:auto}
+.pn{display:none;animation:f .4s}.pn.on{display:block}
+@keyframes f{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:none}}
+h2{font-size:1.7rem;margin:10px 0 6px;color:var(--g)}
+.sub{color:var(--mut);margin-bottom:22px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:14px}
+.c{background:var(--surf);border:1px solid var(--line);border-radius:16px;padding:20px;transition:.25s}
+.c:hover{border-color:var(--g2);transform:translateY(-4px);box-shadow:0 14px 28px rgba(15,107,74,.12)}
+.c small{color:var(--sand);font-weight:700}
+.c h3{font-size:1.02rem;margin-top:4px}
+.c p{color:var(--mut);font-size:.9rem}
+.kv{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:14px;margin-bottom:18px}
+.kv .c b{display:block;color:var(--mut);font-size:.82rem;font-weight:500}
+.goal{background:var(--soft);border-right:4px solid var(--g);border-radius:14px;padding:22px;margin-bottom:18px}
+.srch{width:100%;padding:12px 18px;border-radius:12px;border:1px solid var(--line);background:var(--surf);color:var(--tx);font:400 1rem 'Tajawal',sans-serif;margin-bottom:14px}
+.row{display:flex;justify-content:space-between;gap:12px;align-items:center;background:var(--surf);border:1px solid var(--line);border-radius:12px;padding:13px 18px;margin-bottom:8px}
+.row span{flex:none;background:var(--soft);color:var(--g);padding:2px 12px;border-radius:99px;font-weight:700;font-size:.85rem}
+.ct{display:flex;gap:12px;flex-wrap:wrap}
+.ct a{flex:1;min-width:200px;text-align:center;background:var(--g);color:#fff;text-decoration:none;padding:16px;border-radius:14px;font-weight:700}
+footer{text-align:center;color:var(--mut);padding:26px;font-size:.85rem;border-top:1px solid var(--line)}
+</style>
+</head>
+<body>
+<header>
+<span class="badge">ملف إنجاز معلم</span>
+<h1>أ. سلطان سالم العنزي</h1>
+<p class="role">معلم <b>الدراسات الإسلامية والاجتماعيات</b> — متوسطة أبي حنيفة</p>
+<div class="btns"><a class="btn w" href="#" onclick="go('prof');return false">الأداء الوظيفي</a><a class="btn" href="#" onclick="go('contact');return false">تواصل معي</a></div>
+</header>
+
+<div class="stats">
+<div class="st"><b data-n="201">0</b><small>ساعة تدريبية</small></div>
+<div class="st"><b data-n="16">0</b><small>دورة منجزة</small></div>
+<div class="st"><b data-n="11">0</b><small>محور أداء وظيفي</small></div>
+<div class="st"><b>4.64</b><small>معدل البكالوريوس</small></div>
+</div>
+
+<nav id="tabs">
+<button class="on" data-p="home">الرئيسية</button><button data-p="info">المعلومات الرئيسية</button><button data-p="perf">الأداء الوظيفي</button><button data-p="prof">التنمية المهنية</button><button data-p="plans">الخطط والسجلات</button><button data-p="contact">تواصل</button>
+</nav>
+
+<main>
+<div class="pn on" id="home">
+<h2>الصفحة الرئيسية</h2><p class="sub">الرؤية والمرجعيات التي يقوم عليها عملي.</p>
+<div class="grid" id="hg"></div>
+</div>
+
+<div class="pn" id="info">
+<h2>المعلومات الرئيسية</h2><p class="sub">السيرة الذاتية والمؤهلات.</p>
+<div class="goal"><b>الهدف الوظيفي</b><br>أسعى لتطوير مسيرتي المهنية في مجال التدريب والتطوير وتحقيق أهداف ميثاق التعليم، والإسهام في تعزيز مكانة المعلم العلمية والاجتماعية، والعمل ضمن فريق احترافي لتطوير مهاراتي واكتساب خبرات جديدة، سعياً لتحقيق رؤية المملكة ٢٠٣٠.</div>
+<div class="kv">
+<div class="c"><b>المؤهل العلمي</b>بكالوريوس الدراسات الإسلامية — تخصص عقيدة</div>
+<div class="c"><b>التقدير</b>ممتاز، بمعدل ٤.٦٤</div>
+<div class="c"><b>المدرسة</b>متوسطة أبي حنيفة</div>
+<div class="c"><b>الصفوف</b>الثاني المتوسط والثالث المتوسط</div>
+<div class="c"><b>المواد</b>دراسات إسلامية — اجتماعيات</div>
+</div>
+</div>
+
+<div class="pn" id="perf">
+<h2>الأداء الوظيفي</h2><p class="sub">أحد عشر محوراً تُوثَّق فيها الشواهد والأعمال.</p>
+<div class="grid" id="pg"></div>
+</div>
+
+<div class="pn" id="prof">
+<h2>التنمية المهنية</h2><p class="sub">الدورات التدريبية المنجزة. ابحث بالاسم.</p>
+<input class="srch" id="s" placeholder="ابحث في الدورات…">
+<div id="cl"></div>
+<h2 style="margin-top:30px">ملفات داعمة</h2>
+<div class="grid"><div class="c"><h3>أوراق العمل</h3></div><div class="c"><h3>نماذج الاختبارات</h3></div><div class="c"><h3>الجدول</h3></div><div class="c"><h3>توزيع المنهج</h3></div></div>
+</div>
+
+<div class="pn" id="plans">
+<h2>الخطط والسجلات</h2><p class="sub">أدوات المتابعة والتحسين.</p>
+<div class="grid"><div class="c"><small>٠١</small><h3>الخطط العلاجية</h3><p>معالجة ضعف المتعلمين وتحسين نتائجهم.</p></div><div class="c"><small>٠٢</small><h3>سجلات المتابعة اليومية</h3><p>توثيق الحضور والسلوك والتحصيل يومياً.</p></div></div>
+</div>
+
+<div class="pn" id="contact">
+<h2>معلومات الاتصال</h2><p class="sub">للتواصل أو الاطلاع على الشواهد الأصلية.</p>
+<div class="ct"><a href="tel:0543862497">اتصال: ٠٥٤٣٨٦٢٤٩٧</a><a href="https://wa.me/966543862497">واتساب</a><a href="mailto:xsultanx1@gmail.com">البريد الإلكتروني</a></div>
+</div>
+</main>
+<footer>© ٢٠٢٦ أ. سلطان سالم العنزي — جميع الحقوق محفوظة</footer>
+
+<script>
+const H=["أهداف تدريس الدراسات الإسلامية","الرؤية والرسالة","ميثاق أخلاقيات مهنة التعليم","الأهداف العامة لسياسة التعليم في المملكة","الأهداف العامة للمرحلة المتوسطة","رؤية ورسالة المدرسة","المناسبات الوطنية","الفهرس"];
+const P=["أداء الواجبات الوظيفية","التفاعل مع المجتمع المحلي","التفاعل مع أولياء الأمور","التنويع في استراتيجيات التدريس","تحسين نتائج المتعلمين","إعداد وتنفيذ خطة التعلم","توظيف تقنيات ووسائل التعلم المناسبة","تهيئة البيئة التعليمية","الإدارة الصفية","تحليل نتائج المتعلمين وتشخيص مستوياتهم","تنوع أساليب التقويم"];
+const C=[["الرحلات المعرفية عبر الويب",15],["نظام إدارة التعليم الإلكتروني: منصة مدرستي",4],["نظام إدارة التعليم الإلكتروني: منصة مدرستي (٢)",4],["برنامج السلامة المرورية لمدرسة أبي حنيفة المتوسطة",10],["الرخصة المهنية: معيار المعرفة بالتعلم وكيفية تعلمه",3],["الرخصة المهنية: التربية الإسلامية",6],["التخطيط الاستراتيجي",9],["فن التعامل مع قواعد السلوك والمواظبة",8],["الرخصة المهنية: تربية إسلامية",10],["السنة وأحكامها",25],["المعيار الأول: الالتزام بالقيم الإسلامية الوسطية وأخلاقيات المهنة وتعزيز الهوية الوطنية",15],["فقه الطهارة والصلاة",25],["المعيار الثاني: التطوير المهني المستمر",10],["المعايير المهنية للمعلمين: المجال الثاني، المعرفة المهنية",25],["المعايير المهنية للمعلمين: المجال الثالث، الممارسة المهنية",20],["إدارة المخاطر والأزمات في بيئة العمل",12]];
+const n2=i=>(i+1).toLocaleString('ar-SA',{minimumIntegerDigits:2,useGrouping:false});
+hg.innerHTML=H.map((t,i)=>`<div class="c"><small>${n2(i)}</small><h3>${t}</h3></div>`).join('');
+pg.innerHTML=P.map((t,i)=>`<div class="c"><small>${n2(i)}</small><h3>${t}</h3></div>`).join('');
+function dr(q){cl.innerHTML=C.filter(c=>c[0].includes(q)).map(c=>`<div class="row"><div>${c[0]}</div><span>${c[1].toLocaleString('ar-SA')} ساعة</span></div>`).join('')||'<p class="sub">لا توجد نتائج.</p>'}
+dr('');s.oninput=()=>dr(s.value.trim());
+function go(id){document.querySelectorAll('.pn').forEach(p=>p.classList.toggle('on',p.id===id));document.querySelectorAll('#tabs button').forEach(b=>b.classList.toggle('on',b.dataset.p===id));scrollTo({top:document.getElementById('tabs').offsetTop-10,behavior:'smooth'})}
+tabs.onclick=e=>{const b=e.target.closest('button');if(b)go(b.dataset.p)};
+document.querySelectorAll('[data-n]').forEach(n=>{const T=+n.dataset.n;let c=0;const t=setInterval(()=>{c+=Math.ceil(T/40);if(c>=T){c=T;clearInterval(t)}n.textContent=c.toLocaleString('ar-SA')},35)});
+</script>
+</body>
+</html>
